@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jadwal &amp; Prediksi News Gold (XAUUSD)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="page">
+    <!-- Header Otomatis: Harga Gold Live + Jam Internet WIB -->
+    <header class="topbar">
+      <div>
+        <h1>Monitor News Gold (XAUUSD) Otomatis</h1>
+        <p id="next-countdown" class="sub">Menghitung jadwal news terdekat...</p>
+        <div class="live-badges">
+          <span class="live-dot">●</span>
+          <span>Otomatis penuh (Jam Internet WIB • Gold tiap 15 detik • Berita &amp; Kalender auto-sync)</span>
+        </div>
+      </div>
+
+      <div class="right-stats">
+        <div class="stat-box">
+          <div class="stat-label">XAUUSD Live Spot</div>
+          <div id="gold-price" class="gold-val">Memuat...</div>
+          <div id="gold-spike" class="stat-sub">Memantau pergerakan...</div>
+        </div>
+        <div class="stat-box">
+          <div id="clock-meta" class="stat-label">Jam Internet WIB</div>
+          <div id="live-clock" class="clock-val">--:--:-- WIB</div>
+          <div id="fx-mini" class="stat-sub">USD/IDR: -</div>
+        </div>
+      </div>
+    </header>
+
+    <div id="pc-drift-warn" class="drift-bar hidden"></div>
+
+    <!-- KESIMPULAN OTOMATIS SAAT INI -->
+    <section id="conclusion-box" class="conclusion-box status-wait">
+      <div class="conclusion-top">
+        <span id="conc-badge" class="conc-badge">MEMUAT KESIMPULAN...</span>
+        <span id="conc-time" class="sub"></span>
+      </div>
+      <div id="conc-title" class="conc-title">Menyusun kesimpulan otomatis...</div>
+      <p id="conc-bias" class="conc-text"></p>
+      <div id="conc-action" class="conc-plan"></div>
+    </section>
+
+    <!-- FITUR TANYA SISTEM (AI/PENALARAN OTOMATIS) -->
+    <section class="ask-box">
+      <div class="ask-head">
+        <h2>Tanya Sistem (Minta Pikiran &amp; Analisa Otomatis)</h2>
+        <span class="sub">Sistem langsung menjawab memakai data live XAUUSD, berita terbaru, dan jadwal saat ini.</span>
+      </div>
+
+      <form id="ask-form" class="ask-form">
+        <input
+          type="text"
+          id="ask-input"
+          placeholder="Ketik pertanyaanmu... contoh: Malam ini PPI bagusnya buy atau sell?"
+          required
+        />
+        <button type="submit" class="btn-ask">Tanya</button>
+      </form>
+
+      <div class="quick-questions">
+        <button type="button" class="q-chip" data-q="Malam ini PPI arahnya ke mana?">Malam ini PPI arahnya ke mana?</button>
+        <button type="button" class="q-chip" data-q="Sekarang aman masuk nggak?">Sekarang aman masuk nggak?</button>
+        <button type="button" class="q-chip" data-q="Kenapa news kemarin bikin gold turun terus naik?">Kenapa news kemarin bikin naik-turun menipu?</button>
+        <button type="button" class="q-chip" data-q="Berita sebelumnya apa aja yang lagi tekan gold?">Berita sebelumnya apa yg lagi pengaruhi Gold?</button>
+      </div>
+
+      <div id="ask-answer" class="answer-box hidden"></div>
+    </section>
+
+    <!-- 2 RINGKASAN OTOMATIS: BERITA SEBELUMNYA & HEADLINE LIVE TERBARU -->
+    <section class="two-col">
+      <div class="card">
+        <div class="card-title">Berita Sebelumnya Yang Mempengaruhi Gold</div>
+        <div id="macro-overall-bias" class="bias-line">Memuat...</div>
+        <ul id="previous-news-list" class="clean-list"></ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          Berita Live Terbaru (Otomatis)
+          <span id="news-sentiment-pill" class="sent-pill">Memuat...</span>
+        </div>
+        <ul id="live-headlines-list" class="clean-list">
+          <li class="sub">Menarik headline berita terbaru...</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TABEL JADWAL OTOMATIS (READ ONLY) -->
+    <section class="toolbar">
+      <div class="btn-group">
+        <button class="pill active" data-range="week">1 Minggu</button>
+        <button class="pill" data-range="month">1 Bulan</button>
+      </div>
+      <div class="btn-group">
+        <button class="pill active" data-country="USD">Fokus USD</button>
+        <button class="pill" data-country="MAJOR">USD + Eropa/Inggris/Jepang</button>
+      </div>
+      <span id="last-auto-update" class="sub" style="margin-left:auto;">Auto-refresh aktif</span>
+    </section>
+
+    <section class="schedule-box">
+      <div id="schedule-list" class="schedule-list">
+        <div class="empty">Memuat jadwal otomatis...</div>
+      </div>
+    </section>
+
+    <p class="footnote">
+      Transparansi Real-Time: Jam WIB, harga spot XAUUSD, kurs USD, dan headline berita diperbarui otomatis. Feed kalender publik gratis menyediakan jadwal, Previous, dan Forecast (tidak menyertakan angka Actual detik rilis), sehingga reaksi pasar saat detik rilis dipantau langsung lewat lonjakan harga XAUUSD live &amp; headline terbaru.
+    </p>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

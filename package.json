@@ -1,0 +1,11 @@
+{
+  "name": "gold-news-system",
+  "version": "1.0.0",
+  "description": "Sistem Trading Khusus News XAUUSD/USD: Gatekeeper Anti-Daily-Loss, Kalender Ekonomi WIB, Detektor Konflik Berita, Kalkulator Lot, dan Jurnal Audit.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/analyzer.test.js"
+  },
+  "license": "MIT"
+}
